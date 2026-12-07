@@ -1,373 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T12:48:00.984Z",
+  "generatedAt": "2026-12-07T12:31:20.215Z",
   "windowMonths": 24,
   "source": "Wikidata (moc P585) va Wikipedia tieng Viet, tieng Anh",
   "minLinks": 20,
   "license": "Van ban Wikipedia theo CC BY-SA 4.0, du lieu Wikidata theo CC0 1.0",
   "note": "Khu rieng suu tam tu nguon mo, khong phai bai bien tap cua sukytoancau va khong nam trong kho 149 su kien.",
-  "count": 39,
+  "count": 37,
   "items": [
-    {
-      "key": "Q142077465",
-      "date": "2026-11-07",
-      "titleVi": "Vụ xả súng tại Kraków 2026",
-      "titleEn": "2026 Kraków shooting",
-      "summaryVi": "Vào ngày 7 tháng 11 năm 2026, một vụ xả súng hàng loạt đã xảy ra tại thành phố Kraków, Ba Lan. Hung thủ là Michał Oksiński, 24 tuổi, đã liên tục nổ súng từ ô tô khi đang di chuyển qua Quảng trường chính, khiến 6 người thiệt mạng và 16 người khác bị thương trước khi bị cảnh sát nổ súng khống chế. Sau vụ việc, cơ quan chức năng tiếp tục phát hiện thi thể của ba người thân trong gia đình cậu tại căn hộ của họ ở Ostrowiec Świętokrzyski.",
-      "summaryEn": "On 7 November 2026, a mass shooting took place in Kraków, Poland, when 24-year-old Michał Oksiński opened fire from his car as he drove through the Main Square, killing six people and injuring 15 others. Prior to the attack, Oksiński had fatally shot his parents and sister at their apartment in Ostrowiec Świętokrzyski. He was shot by police following a pursuit and died from his injuries in a hospital two days later. His motives remain under investigation.",
-      "location": "Quảng trường chính Kraków",
-      "latitude": null,
-      "longitude": null,
-      "languages": 32,
-      "revisedAt": "2026-11-25T14:37:11Z",
-      "sources": [
-        {
-          "title": "Vụ xả súng tại Kraków 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/V%E1%BB%A5_x%E1%BA%A3_s%C3%BAng_t%E1%BA%A1i_Krak%C3%B3w_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Kraków shooting",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Krak%C3%B3w_shooting",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Kraków shooting",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q142077465",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q115857612",
-      "date": "2026-11-03",
-      "titleVi": "Bầu cử Hoa Kỳ 2026",
-      "titleEn": "2026 United States elections",
-      "summaryVi": "Bầu cử Hoa Kỳ 2026 là cuộc bầu cử được tổ chức vào ngày 3 tháng 11 năm 2026 tại Hoa Kỳ. Đây là cuộc bầu cử giữa nhiệm kỳ trong nhiệm kỳ thứ hai của đương kim Tổng thống Đảng Cộng hòa Donald Trump. Tất cả 435 ghế tại Hạ viện Hoa Kỳ cùng 35 trong tổng số 100 ghế tại Thượng viện Hoa Kỳ đã được tranh cử để xác định các đại biểu của Quốc hội khóa 120. Ngoài ra, các cuộc bầu cử Thống đốc tại 39 tiểu bang và ba vùng lãnh thổ, bầu cử Tổng chưởng lý tiểu bang, cùng nhiều cuộc bầu cử cấp tiểu bang và địa phương khác cũng đã diễn ra.",
-      "summaryEn": "Elections in the United States were held on November 3, 2026. In these midterm elections, which occurred during the non-consecutive second term of incumbent Republican president Donald Trump, all 435 seats in the U.S. House of Representatives and 35 of the 100 seats in the U.S. Senate were contested to determine the 120th United States Congress. Thirty-nine state and territorial U.S. gubernatorial elections, attorney general elections, and numerous state and local elections were also contested. The Democratic Party obtained a majority in the Senate and House of Representatives, and among state governorships across the United States for the first time since 2010.",
-      "location": null,
-      "latitude": null,
-      "longitude": null,
-      "languages": 39,
-      "revisedAt": "2026-11-28T07:11:06Z",
-      "sources": [
-        {
-          "title": "Bầu cử Hoa Kỳ 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A7u_c%E1%BB%AD_Hoa_K%E1%BB%B3_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 United States elections",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_United_States_elections",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 United States elections",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q115857612",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q141898879",
-      "date": "2026-10-28",
-      "titleVi": "Tai nạn xe lửa tại Toledo 2026",
-      "titleEn": "2026 Urda train collision",
-      "summaryVi": "Tai nạn xe lửa tại Toledo 2026 là một vụ tai nạn đường sắt xảy ra vào lúc 08:54 giờ CET (UTC+01:00) ngày 28 tháng 10 năm 2026, tại Los Yébenes và Urda thuộc tỉnh Toledo, Castilla-La Mancha, Tây Ban Nha.",
-      "summaryEn": "On 28 October 2026 at 08:54 CET (UTC+01:00), an AVE high-speed train collided end-on with a stationary Iryo high-speed train in the municipality of Los Yébenes close to the Urda passing and stabling point (PAET), on the Madrid–Seville high-speed rail line, killing 69 people and injuring over 200 more. Both trains were travelling from Atocha station in Madrid to Santa Justa station in Seville.",
-      "location": "Los Yébenes",
-      "latitude": null,
-      "longitude": null,
-      "languages": 41,
-      "revisedAt": "2026-10-31T11:24:02Z",
-      "sources": [
-        {
-          "title": "Tai nạn xe lửa tại Toledo 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Tai_n%E1%BA%A1n_xe_l%E1%BB%ADa_t%E1%BA%A1i_Toledo_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Urda train collision",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Urda_train_collision",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Toledo train collision",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q141898879",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q141605182",
-      "date": "2026-09-30",
-      "titleVi": "Chuyến bay 1073 của Flydubai",
-      "titleEn": "Flydubai Flight 1073",
-      "summaryVi": "Chuyến bay 1073 của Flydubai là một chuyến bay chở khách quốc tế theo lịch trình thường lệ do Flydubai khai thác từ Sân bay Quốc tế Dubai ở Các Tiểu vương quốc Ả Rập Thống nhất đến Sân bay Ben Gurion gần Tel Aviv, Israel. Vào ngày 30 tháng 9 năm 2026, chiếc Boeing 737 MAX 8 đã phát tín hiệu mã squawk báo hiệu bị cướp máy bay, chuyển hướng khỏi đường bay dự kiến ​​và hạ cánh khẩn cấp xuống Sân bay Tabuk ở Tabuk, Ả Rập Xê Út. Theo báo cáo của hành khách, cơ phó đã đâm cơ trưởng Smit Machchhar trong chuyến bay trong một nỗ lực rõ ràng nhằm cướp hoặc làm rơi máy bay nhưng đã bị hành khách và phi hành đoàn khống chế. Các phi công khác của Flydubai trên máy bay sau đó đã hạ cánh máy bay xuống Tabu",
-      "summaryEn": "On 30 September 2026, Flydubai Flight 1073, while on a scheduled flight from the United Arab Emirates to Israel, made an emergency landing after one of the pilots attempted to crash the plane. The aircraft, a Boeing 737 MAX 8, was flying from Dubai International Airport to Ben Gurion Airport near Tel Aviv. Israeli and UAE officials have described the incident as an attempted terrorist attack.",
-      "location": "Jordan–Saudi Arabia border",
-      "latitude": null,
-      "longitude": null,
-      "languages": 35,
-      "revisedAt": "2026-10-14T13:04:00Z",
-      "sources": [
-        {
-          "title": "Chuyến bay 1073 của Flydubai",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Chuy%E1%BA%BFn_bay_1073_c%E1%BB%A7a_Flydubai",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "Flydubai Flight 1073",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/Flydubai_Flight_1073",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "Flydubai Flight 1073",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q141605182",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q141182413",
-      "date": "2026-08-26",
-      "titleVi": "Lũ lụt Nepal–Tây Tạng 2026",
-      "titleEn": "2026 Nepal–Tibet floods",
-      "summaryVi": "Lũ lụt Nepal–Tây Tạng 2026 là một đợt lũ quét hình thành dọc sông Trishuli đã gây ảnh hưởng hàng loạt tại các khu dân cư thuộc hai huyện Rasuwa và Nuwakot của Nepal sáng ngày 26 tháng 8 năm 2026. Trận lũ cũng tràn qua khu vực cửa khẩu Cát Long (Gyirong) ven biên giới Trung Quốc – Nepal, vốn là huyết mạch giao thương và du lịch quan trọng giữa hai nước. Đây được coi là thảm họa thiên nhiên nghiêm trọng nhất Nepal kể từ trận động đất năm 2015 khi nó đã khiến ít nhất 1.300 người thiệt mạng tại Nepal và 3 người tử vong phía Trung Quốc. Ngoài ra ít nhất 5.000 người được báo cáo là đã mất tích. Trước tình hình nguy cấp, chính quyền đã phát báo động lũ tới các cộng đồng sinh sống dọc sông thuộc các",
-      "summaryEn": "On the morning of 26 August 2026, a series of flash floods and debris flows destroyed the Gyirong Port on the China–Nepal border and struck dozens of settlements along a 72 km (45 mi) stretch of the Trishuli River in Nepal. These events are also known as the 2026 Nepal-China floods, Bhotekoshi flood, or Rasuwa flood.",
-      "location": "Bhotekoshi",
-      "latitude": null,
-      "longitude": null,
-      "languages": 59,
-      "revisedAt": "2026-10-19T14:06:26Z",
-      "sources": [
-        {
-          "title": "Lũ lụt Nepal–Tây Tạng 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/L%C5%A9_l%E1%BB%A5t_Nepal%E2%80%93T%C3%A2y_T%E1%BA%A1ng_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Nepal–Tibet floods",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Nepal–Tibet floods",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q141182413",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q2464643",
-      "date": "2026-08-12",
-      "titleVi": "Nhật thực 12 tháng 8, 2026",
-      "titleEn": "Solar eclipse of August 12, 2026",
-      "summaryVi": "Một sự kiện nhật thực toàn phần đã diễn ra tại điểm nút xuống của quỹ đạo Mặt Trăng vào thứ Tư, ngày 12 tháng 8 năm 2026, với độ che khuất là 1,0386. Nhật thực xảy ra khi Mặt Trăng đi qua giữa Trái Đất và Mặt Trời, do đó che khuất hình ảnh của Mặt Trời đối với người xem trên Trái Đất. Nhật thực toàn phần xảy ra khi đường kính biểu kiến của Mặt Trăng lớn hơn Mặt Trời, lúc này Mặt Trăng sẽ chặn tất cả ánh sáng trực tiếp từ Mặt Trời, biến ban ngày trở thành một màn đêm. Hiện tượng nhật thực toàn phần này chỉ xảy ra trong một đường hẹp trên bề mặt Trái Đất, còn nhật thực một phần có thể được nhìn thấy ở một vùng lớn hơn rộng hàng nghìn km xung quanh. Do sự kiện này diễn ra khoảng 2.3 ngày sau th",
-      "summaryEn": "A total solar eclipse occurred at the Moon's descending node of orbit on Wednesday, 12 August 2026, with a magnitude of 1.0386. Totality occurred in a narrow path across Earth's surface, with the partial solar eclipse visible over a surrounding region thousands of kilometres wide. Occurring about 2.3 days after perigee, the Moon's apparent diameter was larger.",
-      "location": null,
-      "latitude": null,
-      "longitude": null,
-      "languages": 44,
-      "revisedAt": "2026-08-27T10:54:42Z",
-      "sources": [
-        {
-          "title": "Nhật thực 12 tháng 8, 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Nh%E1%BA%ADt_th%E1%BB%B1c_12_th%C3%A1ng_8%2C_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "Solar eclipse of August 12, 2026",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_12%2C_2026",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "solar eclipse of 12 August 2026",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q2464643",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q140984463",
-      "date": "2026-08-10",
-      "titleVi": "Động đất Colombia 2026",
-      "titleEn": "2026 Colombia earthquake",
-      "summaryVi": "Động đất Colombia 2026 xảy ra vào lúc 07:34:27 (UTC-5), ngày 10 tháng 8 năm 2026. Trận động đất có cường độ Mw 7,4 và tâm chấn độ sâu khoảng 110,3 km. Ít nhất 265+ người chết, 3.773+ người bị thương và 4.178+ người mất tích.",
-      "summaryEn": "On 10 August 2026, a Mw 7.4–7.5 earthquake struck the department of Chocó in Colombia, killing at least 335 people, injuring more than 4,600 others, leaving 111 confirmed missing and causing extensive damage across the country. The earthquake was felt across much of western and central Colombia and in parts of neighbouring Ecuador and Panama, and caused extensive damage in Cali, Pereira, Quibdó, Manizales, Armenia, Buenaventura, and other areas.",
-      "location": "San José del Palmar",
-      "latitude": null,
-      "longitude": null,
-      "languages": 34,
-      "revisedAt": "2026-08-15T18:49:47Z",
-      "sources": [
-        {
-          "title": "Động đất Colombia 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99ng_%C4%91%E1%BA%A5t_Colombia_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Colombia earthquake",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Colombia_earthquake",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Colombia earthquake",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140984463",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q140735282",
-      "date": "2026-07-28",
-      "titleVi": "Động đất Kumamoto 2026",
-      "titleEn": "2026 Kumamoto earthquake",
-      "summaryVi": "Động đất Kumamoto 2026 xảy ra vào lúc 16:27 (JST), ngày 28 tháng 7 năm 2026. Trận động đất có cường độ Mww 6,8, tâm chấn độ sâu khoảng 16 km. Cục Khí tượng Nhật Bản đã phát đi cảnh báo sóng thần ở mức khuyến cáo cho khu vực biển Ariake, biển Yatsushiro, nhưng đã được gỡ bỏ sau vài giờ.",
-      "summaryEn": "On 28 July 2026 at approximately 16:27:15 JST, an earthquake struck Kumamoto Prefecture in southern Japan with a magnitude of Mww 6.8 at a depth of 10 km (6.2 mi), later revised to 16 km (9.9 mi). At least 38 people were killed and more than 368 were injured.",
-      "location": null,
-      "latitude": null,
-      "longitude": null,
-      "languages": 28,
-      "revisedAt": "2026-08-24T13:20:47Z",
-      "sources": [
-        {
-          "title": "Động đất Kumamoto 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99ng_%C4%91%E1%BA%A5t_Kumamoto_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Kumamoto earthquake",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Kumamoto_earthquake",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Kumamoto earthquake",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140735282",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q140697660",
-      "date": "2026-07-25",
-      "titleVi": "Vụ tấn công lễ hội Pride ở Berlin năm 2026",
-      "titleEn": "2026 Berlin Pride attack",
-      "summaryVi": "Tối ngày 25 tháng 7 năm 2026, Abdul Ballout đã lái một chiếc xe van lao vào đám đông người đi bộ trong sự kiện Ngày Christopher Street Berlin, một lễ kỷ niệm Pride tại Tiergarten ở trung tâm Berlin, Đức. Vụ việc khiến một phụ nữ tử vong và 29 người khác bị thương, trong đó có nhiều ca nguy kịch. Ballout bỏ chạy khỏi hiện trường và một cuộc truy lùng quy mô lớn đã được triển khai ngay sau đó. Y bị cảnh sát bắn chết vào ngày hôm sau khi lực lượng chức năng tiến hành bắt giữ.",
-      "summaryEn": "On the evening of 25 July 2026, 21-year-old Lebanese-German Abdul Ballout drove a van into a crowd of pedestrians during Berlin Christopher Street Day, a pride celebration in the Tiergarten in central Berlin, Germany. One woman was killed and 29 people were injured, several critically. Ballout fled on foot, and a large-scale manhunt was launched. He was fatally shot the next day by police when they attempted to arrest him.",
-      "location": "Công viên Tiergarten, Berlin",
-      "latitude": null,
-      "longitude": null,
-      "languages": 21,
-      "revisedAt": "2026-08-19T09:19:44Z",
-      "sources": [
-        {
-          "title": "Vụ tấn công lễ hội Pride ở Berlin năm 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/V%E1%BB%A5_t%E1%BA%A5n_c%C3%B4ng_l%E1%BB%85_h%E1%BB%99i_Pride_%E1%BB%9F_Berlin_n%C4%83m_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Berlin Pride attack",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Berlin_Pride_attack",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Berlin Pride van attack",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140697660",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q55640701",
-      "date": "2026-07-19",
-      "titleVi": "Trận chung kết Giải vô địch bóng đá thế giới 2026",
-      "titleEn": "2026 FIFA World Cup final",
-      "summaryVi": "Trận chung kết Giải vô địch bóng đá thế giới 2026 là trận đấu cuối cùng của Giải vô địch bóng đá thế giới 2026, lần thứ 23 của giải đấu do FIFA tổ chức dành cho các đội tuyển bóng đá nam quốc gia. Trận đấu chứng kiến màn tranh tài giữa đội tuyển Tây Ban Nha và đội đương kim vô địch Argentina, và được tổ chức vào ngày 19 tháng 7 năm 2026 tại sân vận động MetLife ở Đông Rutherford, New Jersey, Hoa Kỳ. Trên đường đi đến trận chung kết, Tây Ban Nha đứng nhất bảng H với hai trận thắng và một trận hòa, sau đó vượt qua các đội tuyển Áo ở vòng 32 đội, Bồ Đào Nha ở vòng 16 đội, Bỉ ở vòng tứ kết, và Pháp ở vòng bán kết. Trong khi đó, Argentina giành ngôi đầu bảng J với ba trận toàn thắng, trước khi đá",
-      "summaryEn": "The final match of the 2026 FIFA World Cup—the 23rd edition of the FIFA competition for men's national football teams—was played at MetLife Stadium in East Rutherford, New Jersey, part of the New York metropolitan area, on July 19, 2026. It was contested by Spain and the defending champion Argentina.",
-      "location": "East Rutherford",
-      "latitude": null,
-      "longitude": null,
-      "languages": 46,
-      "revisedAt": "2026-11-10T15:22:24Z",
-      "sources": [
-        {
-          "title": "Trận chung kết Giải vô địch bóng đá thế giới 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_chung_k%E1%BA%BFt_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 FIFA World Cup final",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 FIFA World Cup final",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q55640701",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
     {
       "key": "Q140352499",
       "date": "2026-06-24",
@@ -559,7 +199,7 @@
       "latitude": null,
       "longitude": null,
       "languages": 61,
-      "revisedAt": "2026-11-22T18:37:33Z",
+      "revisedAt": "2026-12-07T06:11:17Z",
       "sources": [
         {
           "title": "Eurovision Song Contest 2026",
@@ -1017,396 +657,684 @@
       ]
     },
     {
-      "key": "Q137652531",
+      "key": "Q49613",
       "date": "2026-01-01",
-      "titleVi": "Vụ hỏa hoạn quán bar ở Crans-Montana 2026",
-      "titleEn": "2026 Crans-Montana bar fire",
-      "summaryVi": "Vụ hỏa hoạn quán bar ở Crans-Montana 2026 là một vụ hỏa hoạn diễn ra vào ngày 1 tháng 1 năm 2026 lúc 01:30 (CET) trong dịp lễ đón năm mới tại quán bar Le Constellation tại thị trấn nghỉ dưỡng trượt tuyết Crans-Montana, Valais, Thụy Sĩ. Vụ hỏa hoạn khiến 40 người thiệt mạng và 116 người bị thương, trong đó 83 người bị bỏng nghiêm trọng được điều trị. Các khoa chăm sóc tích cực tại bang Valais quá tải và bệnh nhân được chuyển đến những bệnh viện khác tại những địa điểm khác ở Thụy Sĩ và tại các nước châu Âu khác. Một lễ tưởng niệm quốc gia chính thức được tổ chức vào ngày 9 tháng 1 năm 2026 để tưởng nhớ những nạn nhân đã qua đời.",
-      "summaryEn": "On 1 January 2026 at 01:26 (CET), during New Year celebrations, a fire broke out at Le Constellation bar in the ski-resort town of Crans-Montana, Valais, Switzerland. Forty-one people died in the fire, and 115 others were injured, with 83 initially being treated for severe burns. Intensive care units in Valais reached capacity, and victims were transported to hospitals in other parts of Switzerland and to other European countries. A national day of mourning was observed on 9 January 2026 in memory of the victims.",
+      "titleVi": "2026",
+      "titleEn": "2026",
+      "summaryVi": "Năm 2026 (MMXXVI) là năm hiện tại, và là một năm thường bắt đầu vào Thứ Năm trong lịch Gregory. Đây là năm thứ 2026 của Công Nguyên hay Anno Domini, năm thứ 26 của thiên niên kỷ 3 và của thế kỷ 21, và là năm thứ bảy của thập niên 2020.",
+      "summaryEn": "2026 (MMXXVI) is the current year, and is a common year starting on Thursday of the Gregorian calendar, the 2026th year of the Common Era (CE) and Anno Domini (AD) designations, the 26th year of the 3rd millennium and the 21st century, and the 7th year of the 2020s decade.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 45,
-      "revisedAt": "2026-11-14T19:43:21Z",
+      "languages": 194,
+      "revisedAt": "2026-12-07T08:25:29Z",
       "sources": [
         {
-          "title": "Vụ hỏa hoạn quán bar ở Crans-Montana 2026",
+          "title": "2026",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/V%E1%BB%A5_h%E1%BB%8Fa_ho%E1%BA%A1n_qu%C3%A1n_bar_%E1%BB%9F_Crans-Montana_2026",
+          "url": "https://vi.wikipedia.org/wiki/2026",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 Crans-Montana bar fire",
+          "title": "2026",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Crans-Montana_bar_fire",
+          "url": "https://en.wikipedia.org/wiki/2026",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 Crans-Montana bar fire",
+          "title": "2026",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q137652531",
+          "url": "https://www.wikidata.org/wiki/Q49613",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q113376256",
+      "key": "Q5020214",
       "date": "2026-01-01",
-      "titleVi": "Cúp bóng đá nữ châu Á 2026",
-      "titleEn": "2026 AFC Women's Asian Cup",
-      "summaryVi": "Cúp bóng đá nữ châu Á 2026 là mùa giải lần thứ 21 của Cúp bóng đá nữ châu Á, giải đấu bóng đá quốc tế bốn năm một lần dành cho các đội tuyển nữ quốc gia thành viên của Liên đoàn bóng đá châu Á (AFC). Giải đấu được tổ chức tại Úc từ ngày 1 đến ngày 21 tháng 3 năm 2026.",
-      "summaryEn": "The 2026 AFC Women's Asian Cup was the 21st edition of the AFC Women's Asian Cup, the quadrennial international football tournament in Asia competed by the women's national teams in the Asian Football Confederation (AFC).",
+      "titleVi": "Giải vô địch bóng đá thế giới 2026",
+      "titleEn": "2026 FIFA World Cup",
+      "summaryVi": "Giải vô địch bóng đá thế giới 2026 là giải vô địch bóng đá thế giới lần thứ 23, giải đấu bóng đá quốc tế được tổ chức bốn năm một lần với sự tham gia của các đội tuyển bóng đá quốc gia nam đến từ các liên đoàn trực thuộc FIFA. Giải đấu được diễn ra từ ngày 11 tháng 6 đến ngày 19 tháng 7 năm 2026, và đây là lần đầu tiên World Cup được đồng tổ chức tại 16 thành phố khác nhau thuộc ba quốc gia gồm Hoa Kỳ, México, và Canada. Đặc biệt, đây cũng là kỳ World Cup đầu tiên do ba quốc gia cùng đăng cai, đồng thời cũng là lần đầu tiên mà số đội tham gia tranh tài được mở rộng thành 48 đội tham dự, thay vì 32 đội trước đây.",
+      "summaryEn": "The 2026 FIFA World Cup was the 23rd FIFA World Cup, the quadrennial international men's soccer championship contested by the national teams of the member associations of FIFA. The tournament began on June 11, 2026, and concluded on July 19 with Spain winning the championship for the second time. It was jointly hosted by 16 cities—11 in the United States, 3 in Mexico, and 2 in Canada. The tournament was the first FIFA World Cup to be hosted by three countries and the first to include 48 teams, an expansion from the previous 32-team format.",
+      "location": "Sân vận động Arrowhead",
+      "latitude": null,
+      "longitude": null,
+      "languages": 128,
+      "revisedAt": "2026-12-02T04:13:49Z",
+      "sources": [
+        {
+          "title": "Giải vô địch bóng đá thế giới 2026",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5020214",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q4630399",
+      "date": "2026-01-01",
+      "titleVi": "Thế vận hội Mùa đông 2026",
+      "titleEn": "2026 Winter Olympics",
+      "summaryVi": "Thế vận hội Mùa đông 2026, chính thức được gọi là Thế vận hội Mùa đông lần thứ XXV, và thường được gọi là Milano-Cortina 2026, là một sự kiện thể thao đa môn quốc tế diễn ra từ ngày 6 đến ngày 22 tháng 2 năm 2026 ở các thành phố Milano và Cortina d'Ampezzo của Ý. Cuộc bầu chọn đã được tổ chức vào ngày 24 tháng 6 năm 2019 tại Phiên họp IOC lần thứ 134 ở Lausanne, Thụy Sĩ, tòa nhà của trụ sở chính IOC. Milano-Cortina được bầu làm chủ nhà, đánh bại Stockholm-Åre.",
+      "summaryEn": "The 2026 Winter Olympics, officially the XXV Olympic Winter Games and commonly known as Milano Cortina 2026, were an international winter multi-sport event held from 6 to 22 February 2026, at multiple sites across Lombardy, Veneto and Trentino-Alto Adige/Südtirol, with competition in selected events beginning on 4 February 2026. Featuring the debut of ski mountaineering as a Winter Olympic event, Milano Cortina 2026 was the first Olympic Games under the IOC presidency of Kirsty Coventry.",
+      "location": "Milano",
+      "latitude": null,
+      "longitude": null,
+      "languages": 89,
+      "revisedAt": "2026-11-23T17:43:57Z",
+      "sources": [
+        {
+          "title": "Thế vận hội Mùa đông 2026",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/Th%E1%BA%BF_v%E1%BA%ADn_h%E1%BB%99i_M%C3%B9a_%C4%91%C3%B4ng_2026",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 Winter Olympics",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 Winter Olympics",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4630399",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q27016751",
+      "date": "2026-01-01",
+      "titleVi": "Đại hội Thể thao châu Á 2026",
+      "titleEn": "2026 Asian Games",
+      "summaryVi": "Đại hội Thể thao châu Á 2026 , tên chính thức là Á vận hội lần thứ XX hay còn được biết đến là Aichi-Nagoya 2026, là một sự kiện thể thao đa môn diễn ra từ ngày 19 tháng 9 đến ngày 4 tháng 10 năm 2026 tại Aichi và các địa phương lận cận ở Nhật Bản, với trung tâm là thành phố thủ phủ Nagoya. Đây là thành phố thứ ba của Nhật Bản đăng cai Đại hội Thể thao châu Á, sau Tokyo vào năm 1958 và Hiroshima vào năm 1994. Sự kiện đánh dấu kỷ niệm 75 năm kể từ Đại hội Thể thao châu Á lần đầu tiên tổ chức tại New Dehli, Ấn Độ.",
+      "summaryEn": "The 2026 Asian Games , officially the XX Asian Games (第二十回アジア競技大会) and also known as Aichi–Nagoya 2026 (愛知・名古屋2026), was a multi-sport event held in Aichi Prefecture in Japan from 19 September to 4 October 2026 though several competitions started from 10 September. Nagoya, the capital city of Aichi Prefecture, is the third Japanese city to host the Asian Games, after Tokyo in 1958 and Hiroshima in 1994. Though Aichi Prefecture was the primary host, the competitions took place in three other prefectures and Tokyo Metropolis as well. The event returned to its traditional four-year cycle, after the postponement of 2022 edition to 2023 due to the COVID-19 pandemic. The Games marked the 75th anni",
+      "location": "Aichi",
+      "latitude": null,
+      "longitude": null,
+      "languages": 34,
+      "revisedAt": "2026-11-18T00:12:50Z",
+      "sources": [
+        {
+          "title": "Đại hội Thể thao châu Á 2026",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%99i_Th%E1%BB%83_thao_ch%C3%A2u_%C3%81_2026",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 Asian Games",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_Asian_Games",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 Asian Games",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q27016751",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q131356832",
+      "date": "2026-01-01",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng A)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group A",
+      "summaryVi": "Bảng A của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm bốn đội tuyển: Đức, Luxembourg, Bắc Ireland và Slovakia. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 9 đến tháng 11 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group A was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group A consisted of four teams: Germany, Luxembourg, Northern Ireland and Slovakia. The teams played against each other home-and-away in a round-robin format from September to November 2025.",
       "location": null,
+      "latitude": null,
+      "longitude": null,
+      "languages": 22,
+      "revisedAt": "2025-11-18T06:46:35Z",
+      "sources": [
+        {
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng A)",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_A)",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup qualification – UEFA Group A",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_A",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup qualification – UEFA Group A",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131356832",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q131356850",
+      "date": "2026-01-01",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng B)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group B",
+      "summaryVi": "Bảng B của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm bốn đội tuyển: Kosovo, Slovenia, Thụy Điển và Thụy Sĩ. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 9 đến tháng 11 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group B was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group B consisted of four teams: Kosovo, Slovenia, Sweden and Switzerland. The teams played against each other home-and-away in a round-robin format from September to November 2025.",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "languages": 22,
+      "revisedAt": "2025-11-19T11:22:22Z",
+      "sources": [
+        {
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng B)",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_B)",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup qualification – UEFA Group B",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_B",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup qualification – UEFA Group B",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131356850",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q131356857",
+      "date": "2026-01-01",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng C)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group C",
+      "summaryVi": "Bảng C của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm bốn đội tuyển: Đan Mạch, Belarus, Hy Lạp và Scotland. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 9 đến tháng 11 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group C was one of the twelve UEFA groups in the World Cup qualification tournament that decided which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group C consisted of four teams: Belarus, Denmark, Greece and Scotland. The teams played against each other home-and-away in a round-robin format from September to November 2025.",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "languages": 21,
+      "revisedAt": "2026-03-27T10:24:33Z",
+      "sources": [
+        {
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng C)",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_C)",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup qualification – UEFA Group C",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup qualification – UEFA Group C",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131356857",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q131356873",
+      "date": "2026-01-01",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng D)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group D",
+      "summaryVi": "Bảng D của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm bốn đội tuyển: Pháp, Azerbaijan, Iceland và Ukraina. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 9 đến tháng 11 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group D was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group D consisted of four teams: Azerbaijan, France, Iceland and Ukraine. The teams played against each other home-and-away in a round-robin format from September to November 2025.",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "languages": 21,
+      "revisedAt": "2025-11-17T04:13:01Z",
+      "sources": [
+        {
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng D)",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_D)",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup qualification – UEFA Group D",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 FIFA World Cup qualification – UEFA Group D",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131356873",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q135278398",
+      "date": "2026-01-01",
+      "titleVi": "Siêu cúp bóng đá châu Âu 2026",
+      "titleEn": "2026 UEFA Super Cup",
+      "summaryVi": "Trận Siêu cúp bóng đá châu Âu 2026 sẽ là lần tổ chức thứ 51 của Siêu cúp bóng đá châu Âu, trận đấu bóng đá thường niên do UEFA tổ chức và bao gồm hai đội đương kim vô địch của hai giải đấu cấp câu lạc bộ hàng đầu châu Âu. Trận đấu chứng kiến màn tranh tài giữa Paris Saint-Germain và Aston Villa, và được diễn ra trên sân vận động Red Bull Arena ở Salzburg, Áo vào ngày 12 tháng 8 năm 2026.",
+      "summaryEn": "The 2026 UEFA Super Cup was the 51st edition of the UEFA Super Cup, an annual football match organised by UEFA and contested by the reigning champions of the top two European club competitions, the UEFA Champions League and the UEFA Europa League. The match featured French club Paris Saint-Germain, the winners of the 2025–26 UEFA Champions League and reigning UEFA Super Cup title holders, and English club Aston Villa, the winners of the 2025–26 UEFA Europa League. It was played at the Red Bull Arena in Salzburg, Austria, on 12 August 2026.",
+      "location": null,
+      "latitude": null,
+      "longitude": null,
+      "languages": 26,
+      "revisedAt": "2026-08-18T20:00:30Z",
+      "sources": [
+        {
+          "title": "Siêu cúp bóng đá châu Âu 2026",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/Si%C3%AAu_c%C3%BAp_b%C3%B3ng_%C4%91%C3%A1_ch%C3%A2u_%C3%82u_2026",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 UEFA Super Cup",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_UEFA_Super_Cup",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 UEFA Super Cup",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135278398",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q135334216",
+      "date": "2026-01-01",
+      "titleVi": "Giải quần vợt Wimbledon 2026",
+      "titleEn": "2026 Wimbledon Championships",
+      "summaryVi": "Giải quần vợt Wimbledon 2026 là lần tổ chức thứ 139 của Giải quần vợt Wimbledon, một giải quần vợt Grand Slam diễn ra tại All England Lawn Tennis and Croquet Club ở Wimbledon, Anh và dự kiến được tổ chức từ ngày 29 tháng 6 đến ngày 12 tháng 7 năm 2026, với các vòng loại diễn ra từ ngày 22 đến ngày 25 tháng 6 năm 2026.",
+      "summaryEn": "The 2026 Wimbledon Championships was the 139th edition of the Wimbledon Championships, a major tennis tournament, which took place at the All England Lawn Tennis and Croquet Club in Wimbledon, London, England, from 29 June to 12 July 2026, with the qualifying rounds taking place between 22 and 25 June 2026.",
+      "location": "All England Lawn Tennis and Croquet Club",
+      "latitude": null,
+      "longitude": null,
+      "languages": 25,
+      "revisedAt": "2026-07-07T21:08:39Z",
+      "sources": [
+        {
+          "title": "Giải quần vợt Wimbledon 2026",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/Gi%E1%BA%A3i_qu%E1%BA%A7n_v%E1%BB%A3t_Wimbledon_2026",
+          "language": "vi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 Wimbledon Championships",
+          "publisher": "Wikipedia tiếng Anh",
+          "url": "https://en.wikipedia.org/wiki/2026_Wimbledon_Championships",
+          "language": "en",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "2026 Wimbledon Championships",
+          "publisher": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135334216",
+          "language": "multilingual",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "Q134726007",
+      "date": "2026-01-01",
+      "titleVi": "Quả bóng vàng châu Âu 2026",
+      "titleEn": "2026 Ballon d'Or",
+      "summaryVi": "Quả bóng vàng châu Âu 2026 là lễ trao giải Quả bóng vàng châu Âu thường niên lần thứ 70 do tạp chí France Football tổ chức, nhằm vinh danh những cầu thủ xuất sắc nhất thế giới ở mùa giải 2025–26. Đây là lần thứ năm giải thưởng được trao dựa trên thành tích của một mùa giải thay vì một năm dương lịch, với giai đoạn xét chọn kéo dài từ ngày 3 tháng 8 năm 2025 đến ngày 19 tháng 7 năm 2026. Lễ trao giải diễn ra vào ngày 26 tháng 10 năm 2026 tại nhà hát London Palladium ở Luân Đôn. Đây cũng là lần đầu tiên sự kiện được tổ chức bên ngoài nước Pháp.",
+      "summaryEn": "The 2026 Ballon d'Or was the 70th annual ceremony of the Ballon d'Or, presented by France Football, recognising the best footballers in the world in the 2025–26 season. For the fifth time in the history of the award, it was given based on the results of the season instead of the calendar year. This is the period from 3 August 2025 to 19 July 2026. The ceremony took place on 26 October 2026 at the London Palladium in London. This also marked the first time the ceremony was organised outside France or Switzerland.",
+      "location": "London Palladium",
       "latitude": null,
       "longitude": null,
       "languages": 24,
-      "revisedAt": "2026-09-20T07:26:45Z",
+      "revisedAt": "2026-10-28T19:03:31Z",
       "sources": [
         {
-          "title": "Cúp bóng đá nữ châu Á 2026",
+          "title": "Quả bóng vàng châu Âu 2026",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/C%C3%BAp_b%C3%B3ng_%C4%91%C3%A1_n%E1%BB%AF_ch%C3%A2u_%C3%81_2026",
+          "url": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A3_b%C3%B3ng_v%C3%A0ng_ch%C3%A2u_%C3%82u_2026",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 AFC Women's Asian Cup",
+          "title": "2026 Ballon d'Or",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_AFC_Women's_Asian_Cup",
+          "url": "https://en.wikipedia.org/wiki/2026_Ballon_d'Or",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 AFC Women's Asian Cup",
+          "title": "2026 Ballon d'Or",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q113376256",
+          "url": "https://www.wikidata.org/wiki/Q134726007",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q113376498",
+      "key": "Q131356890",
       "date": "2026-01-01",
-      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Á",
-      "titleEn": "2026 FIFA World Cup qualification (AFC)",
-      "summaryVi": "Khu vực châu Á của vòng loại Giải vô địch bóng đá thế giới 2026 sẽ đóng vai trò là vòng loại cho Giải vô địch bóng đá thế giới 2026, được tổ chức tại Canada, Hoa Kỳ và Mexico, dành cho các đội tuyển quốc gia là thành viên của Liên đoàn bóng đá châu Á (AFC). Tổng cộng có tám suất tham dự trực tiếp tại vòng chung kết và một suất vào vòng play-off liên lục địa có sẵn dành cho các đội tuyển AFC.",
-      "summaryEn": "The Asian section of the 2026 FIFA World Cup qualification acted as qualifiers for the 2026 FIFA World Cup for national teams of the Asian Football Confederation (AFC). AFC teams were allocated eight direct qualifying slots and one inter-confederation play-off slot.",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng E)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group E",
+      "summaryVi": "Bảng E của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm bốn đội tuyển: Tây Ban Nha, Thổ Nhĩ Kỳ, Gruzia và Bulgaria. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 9 đến tháng 11 năm 2025",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group E was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup tournament in Canada, Mexico and the United States. Group E consisted of four teams: Bulgaria, Georgia, Spain and Turkey. The teams played against each other home-and-away in a round-robin format from September to November 2025.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 35,
-      "revisedAt": "2026-04-24T15:14:00Z",
+      "languages": 23,
+      "revisedAt": "2026-03-24T12:51:58Z",
       "sources": [
         {
-          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Á",
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng E)",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%81",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_E)",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup qualification (AFC)",
+          "title": "2026 FIFA World Cup qualification – UEFA Group E",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_(AFC)",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_E",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup qualification (AFC)",
+          "title": "2026 FIFA World Cup qualification – UEFA Group E",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q113376498",
+          "url": "https://www.wikidata.org/wiki/Q131356890",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q113587378",
+      "key": "Q131356908",
       "date": "2026-01-01",
-      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực Nam Mỹ",
-      "titleEn": "2026 FIFA World Cup qualification (CONMEBOL)",
-      "summaryVi": "Khu vực Nam Mỹ của vòng loại Giải vô địch bóng đá thế giới 2026 đóng vai trò là vòng loại cho Giải vô địch bóng đá thế giới 2026 được tổ chức tại Canada, Hoa Kỳ và Mexico dành cho các đội tuyển quốc gia là thành viên của CONMEBOL. Tổng cộng có 6 suất vào thẳng vòng chung kết và 1 suất vào vòng play-off liên lục địa dành cho các đội CONMEBOL.",
-      "summaryEn": "The South American section of the 2026 FIFA World Cup qualification acted as qualifiers for the 2026 FIFA World Cup held in Canada, Mexico, and the United States, for national teams who were members of CONMEBOL. A total of 6 direct slots in the final tournament and 1 inter-confederation play-off slot were available for CONMEBOL teams.",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng F)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group F",
+      "summaryVi": "Bảng F của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm bốn đội tuyển: Bồ Đào Nha, Hungary, Cộng hòa Ireland và Armenia. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 9 đến tháng 11 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group F was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group F consisted of four teams: Armenia, Hungary, Portugal and the Republic of Ireland. The teams played against each other home-and-away in a round-robin format from September to November 2025.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 32,
-      "revisedAt": "2026-11-13T19:55:15Z",
+      "languages": 22,
+      "revisedAt": "2026-03-27T10:43:53Z",
       "sources": [
         {
-          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực Nam Mỹ",
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng F)",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_Nam_M%E1%BB%B9",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_F)",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup qualification (CONMEBOL)",
+          "title": "2026 FIFA World Cup qualification – UEFA Group F",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_(CONMEBOL)",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_F",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup qualification (CONMEBOL)",
+          "title": "2026 FIFA World Cup qualification – UEFA Group F",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q113587378",
+          "url": "https://www.wikidata.org/wiki/Q131356908",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q115915259",
+      "key": "Q131356912",
       "date": "2026-01-01",
-      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Phi",
-      "titleEn": "2026 FIFA World Cup qualification (CAF)",
-      "summaryVi": "Khu vực châu Phi của vòng loại Giải vô địch bóng đá thế giới 2026 đóng vai trò là vòng loại của Giải vô địch bóng đá thế giới 2026, được tổ chức tại Hoa Kỳ, Canada và Mexico, dành cho các đội tuyển quốc gia là thành viên của Liên đoàn bóng đá châu Phi (CAF). Tổng cộng có chín suất trực tiếp tham dự vòng chung kết và một suất vào vòng play-off liên lục địa có sẵn cho các đội tuyển thuộc CAF.",
-      "summaryEn": "The 2026 FIFA World Cup qualification (CAF) was the African section of the qualification tournament for the 2026 FIFA World Cup, held in the United States, Canada and Mexico. A total of nine slots in the final tournament and one inter-confederation play-off slot were reserved for Confederation of African Football (CAF) teams.",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng G)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group G",
+      "summaryVi": "Bảng G của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm năm đội tuyển: Phần Lan, Litva, Malta, Hà Lan và Ba Lan. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 3 đến tháng 11 năm 2025. Tuy nhiên, vì Hà Lan đã tham dự vòng tứ kết Nations League A vào tháng 3 nên đội tuyển này sẽ bắt đầu chiến dịch vòng loại vào tháng 6 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group G was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group G consisted of five teams: Finland, Lithuania, Malta, the Netherlands and Poland. The teams played against each other home-and-away in a round-robin format from March to November 2025. However, as the Netherlands were involved in the Nations League A quarter-finals in March, they began their qualifying campaign in June 2025.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 33,
-      "revisedAt": "2026-08-31T04:43:00Z",
+      "languages": 23,
+      "revisedAt": "2025-11-18T06:49:24Z",
       "sources": [
         {
-          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Phi",
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng G)",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_Phi",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_G)",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup qualification (CAF)",
+          "title": "2026 FIFA World Cup qualification – UEFA Group G",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_(CAF)",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_G",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup qualification (CAF)",
+          "title": "2026 FIFA World Cup qualification – UEFA Group G",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q115915259",
+          "url": "https://www.wikidata.org/wiki/Q131356912",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q115915260",
+      "key": "Q131356921",
       "date": "2026-01-01",
-      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực Bắc, Trung Mỹ và Caribe",
-      "titleEn": "2026 FIFA World Cup qualification (CONCACAF)",
-      "summaryVi": "Khu vực Bắc, Trung Mỹ và Caribe (CONCACAF) của Vòng loại Giải vô địch bóng đá thế giới 2026 sẽ đóng vai trò là vòng loại cho FIFA World Cup 2026, được tổ chức tại Canada, Mexico và Hoa Kỳ. Khu vực CONCACAF có ba suất trực tiếp và hai suất dự vòng play-off liên lục địa để tranh vé tham dự vòng chung kết.",
-      "summaryEn": "The North, Central American and Caribbean section of the 2026 FIFA World Cup qualification acted as the qualifiers for the 2026 FIFA World Cup, held in Canada, Mexico, and the United States, for national teams which were members of the Confederation of North, Central American and Caribbean Association Football (CONCACAF). Three direct slots and two inter-confederation play-off slots in the final tournament were available for CONCACAF teams.",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng H)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group H",
+      "summaryVi": "Bảng H của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm năm đội tuyển: Áo, Bosnia và Hercegovina, Síp, România và San Marino. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 3 đến tháng 11 năm 2025. Tuy nhiên, vì Áo đã tham dự vòng play-off thăng hạng/xuống hạng Nations League vào tháng 3 nên đội tuyển này sẽ bắt đầu chiến dịch vòng loại vào tháng 6 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group H was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group H consisted of five teams: Austria, Bosnia and Herzegovina, Cyprus, Romania and San Marino. The teams played against each other home-and-away in a round-robin format from March to November 2025. However, as Austria were involved in the Nations League promotion/relegation play-offs in March, they began their qualifying campaign in June 2025.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 32,
-      "revisedAt": "2026-06-08T14:50:51Z",
+      "languages": 22,
+      "revisedAt": "2025-11-19T11:42:23Z",
       "sources": [
         {
-          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực Bắc, Trung Mỹ và Caribe",
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng H)",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_B%E1%BA%AFc%2C_Trung_M%E1%BB%B9_v%C3%A0_Caribe",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_H)",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup qualification (CONCACAF)",
+          "title": "2026 FIFA World Cup qualification – UEFA Group H",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_(CONCACAF)",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup qualification (CONCACAF)",
+          "title": "2026 FIFA World Cup qualification – UEFA Group H",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q115915260",
+          "url": "https://www.wikidata.org/wiki/Q131356921",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q115942640",
+      "key": "Q131356926",
       "date": "2026-01-01",
-      "titleVi": "Giải đua xe Công thức 1 2026",
-      "titleEn": "2026 Formula One World Championship",
-      "summaryVi": "Giải đua xe Công thức 1 2026 là mùa giải Công thức 1 thứ 77 vào năm 2026. Giải đua được Liên đoàn Ô tô Quốc tế (FIA), cơ quan quản lý môn đua xe thể thao quốc tế, công nhận là giải đấu cao nhất dành cho xe đua bánh hở. Giải đua xe Công thức 1 2026 đang diễn ra trong vòng 23 chặng đua trên khắp thế giới, bắt đầu vào tháng 3 và kết thúc vào tháng 12. Các tay đua và đội đua tranh tài cho các danh hiệu Tay đua Vô địch thế giới và Đội đua Vô địch thế giới. Lando Norris là cựu đuơng kim vô địch Tay đua thế giới trong khi McLaren-Mercedes là đuơng kim vô địch Đội đua thế giới. Kimi Antonelli (Mercedes) đã giành chức vô địch Tay đua thế giới tại Giải đua ô tô Công thức 1 Thành phố México. Anh giành ",
-      "summaryEn": "The 2026 FIA Formula One World Championship is a motor racing championship for Formula One cars and the 77th running of the Formula One World Championship. It is recognised by the Fédération Internationale de l'Automobile (FIA), the governing body of international motorsport, as the highest class of competition for open-wheel racing cars. The championship is contested over twenty-three Grands Prix held around the world. It began in March and is scheduled to end in December.",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng I)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group I",
+      "summaryVi": "Bảng I của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm năm đội tuyển: Estonia, Israel, Ý, Moldova và Na Uy. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 3 đến tháng 11 năm 2025. Tuy nhiên, vì Ý đã tham dự vòng tứ kết Nations League A vào tháng 3 nên đội tuyển này sẽ bắt đầu chiến dịch vòng loại vào tháng 6 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group I was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group I consisted of five teams: Estonia, Israel, Italy, Moldova and Norway. The teams played against each other home-and-away in a round-robin format from March to November 2025. However, as Italy were involved in the Nations League A quarter-finals in March, they began their qualifying campaign in June 2025.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 45,
-      "revisedAt": "2026-11-30T06:12:07Z",
+      "languages": 22,
+      "revisedAt": "2026-03-27T03:23:05Z",
       "sources": [
         {
-          "title": "Giải đua xe Công thức 1 2026",
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng I)",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Gi%E1%BA%A3i_%C4%91ua_xe_C%C3%B4ng_th%E1%BB%A9c_1_2026",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_I)",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 Formula One World Championship",
+          "title": "2026 FIFA World Cup qualification – UEFA Group I",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_I",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 Formula One World Championship",
+          "title": "2026 FIFA World Cup qualification – UEFA Group I",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q115942640",
+          "url": "https://www.wikidata.org/wiki/Q131356926",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q138503695",
+      "key": "Q131356931",
       "date": "2026-01-01",
-      "titleVi": "Chiến tranh Iran 2026",
-      "titleEn": "2026 Iran war",
-      "summaryVi": "Vào ngày 28 tháng 2 năm 2026, Israel và Hoa Kỳ đã phát động một cuộc tấn công phối hợp nhắm vào nhiều địa điểm khác nhau tại Iran. Chiến dịch này có mật danh là Chiến dịch Sư tử Gầm theo phía Israel và Chiến dịch Cơn thịnh nộ Sử thi theo Bộ Chiến tranh Hoa Kỳ. Cuộc tấn công nhắm vào các quan chức chủ chốt, chỉ huy quân sự và các cơ sở trọng yếu của Iran, bao gồm cả vụ ám sát Lãnh đạo Tối cao thứ hai của Iran, Ali Khamenei.",
-      "summaryEn": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies, following the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023. Amid ongoing US–Iran negotiations regarding Iran's nuclear program, the war began when the US and Israel conducted hundreds of air strikes on targets across Iran, including strikes that assassinated Supreme Leader Ali Khamenei alongside several other Iranian officials. Iran responded by launching missiles and drones against US allies in the Middle East and blocking trade through the Strait of Hormuz, resulting in an unprecedented global fuel crisis",
-      "location": "Tehran",
-      "latitude": null,
-      "longitude": null,
-      "languages": 102,
-      "revisedAt": "2026-11-28T05:32:39Z",
-      "sources": [
-        {
-          "title": "Chiến tranh Iran 2026",
-          "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_Iran_2026",
-          "language": "vi",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Iran war",
-          "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
-          "language": "en",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "title": "2026 Iran War",
-          "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q138503695",
-          "language": "multilingual",
-          "license": "CC0 1.0"
-        }
-      ]
-    },
-    {
-      "key": "Q128810065",
-      "date": "2026-01-01",
-      "titleVi": "Giải vô địch bóng đá thế giới 2026 (Bảng B)",
-      "titleEn": "2026 FIFA World Cup Group B",
-      "summaryVi": "Bảng B của Giải vô địch bóng đá thế giới 2026 được diễn ra từ ngày 12 đến ngày 24 tháng 6 năm 2026. Bảng này bao gồm các đội tuyển Canada, Qatar, Thụy Sĩ và Bosna và Hercegovina. Hai đội đứng đầu mỗi bảng, cùng với đội xếp thứ ba nếu là một trong tám đội có thành tích tốt nhất, sẽ giành quyền vào vòng đấu loại trực tiếp.",
-      "summaryEn": "Group B of the 2026 FIFA World Cup took place from June 12 to 24, 2026. The group consisted of Canada (co-host), Bosnia and Herzegovina, Qatar, and Switzerland. This also marked the return of Bosnia and Herzegovina to the World Cup finals, with the Bosnians making their first appearance since 2014.",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng J)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group J",
+      "summaryVi": "Bảng J của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm năm đội tuyển: Bỉ, Kazakhstan, Liechtenstein, Bắc Macedonia và Wales. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 3 đến tháng 11 năm 2025. Tuy nhiên, vì Bỉ đã tham dự vòng play-off thăng hạng/xuống hạng Nations League vào tháng 3 nên đội tuyển này sẽ bắt đầu chiến dịch vòng loại vào tháng 6 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group J was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group J consisted of five teams: Belgium, Kazakhstan, Liechtenstein, North Macedonia and Wales. The teams played against each other home-and-away in a round-robin format from March to November 2025. However, as Belgium were involved in the Nations League promotion/relegation play-offs in March, they began their qualifying campaign in June 2025.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 39,
-      "revisedAt": "2026-07-20T06:04:12Z",
+      "languages": 23,
+      "revisedAt": "2025-11-28T02:09:53Z",
       "sources": [
         {
-          "title": "Giải vô địch bóng đá thế giới 2026 (Bảng B)",
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng J)",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_(B%E1%BA%A3ng_B)",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_J)",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup Group B",
+          "title": "2026 FIFA World Cup qualification – UEFA Group J",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_B",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_J",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup Group B",
+          "title": "2026 FIFA World Cup qualification – UEFA Group J",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q128810065",
+          "url": "https://www.wikidata.org/wiki/Q131356931",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q128810066",
+      "key": "Q131356933",
       "date": "2026-01-01",
-      "titleVi": "Giải vô địch bóng đá thế giới 2026 (Bảng C)",
-      "titleEn": "2026 FIFA World Cup Group C",
-      "summaryVi": "Bảng C của Giải vô địch bóng đá thế giới 2026 được diễn ra từ ngày 13 đến ngày 24 tháng 6 năm 2026. Bảng này bao gồm các đội tuyển Brasil, Maroc, Haiti và Scotland. Hai đội đứng đầu mỗi bảng, cùng với đội xếp thứ ba nếu là một trong tám đội có thành tích tốt nhất, sẽ giành quyền vào vòng đấu loại trực tiếp.",
-      "summaryEn": "Group C of the 2026 FIFA World Cup took place from June 13 to 24, 2026. The group consisted of Brazil, Morocco, Haiti, and Scotland. Brazil, Morocco and Scotland were also drawn together in Group A in the 1998 edition of the competition, which was also Scotland's latest appearance prior to this tournament. This also marked Haiti's first appearance in the World Cup finals since 1974, following a 52-year absence.",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng K)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group K",
+      "summaryVi": "Bảng K của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm năm đội tuyển: Albania, Andorra, Anh, Latvia và Serbia. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 3 đến tháng 11 năm 2025. Tuy nhiên, vì Serbia đã tham dự vòng play-off thăng hạng/xuống hạng Nations League vào tháng 3 nên đội tuyển này sẽ bắt đầu chiến dịch vòng loại vào tháng 6 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group K was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group K consisted of five teams: Albania, Andorra, England, Latvia and Serbia. The teams played against each other home-and-away in a round-robin format from March to November 2025. However, as Serbia were involved in the Nations League promotion/relegation play-offs in March, they began their qualifying campaign in June 2025.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 39,
-      "revisedAt": "2026-07-20T06:10:03Z",
+      "languages": 21,
+      "revisedAt": "2026-09-01T11:06:44Z",
       "sources": [
         {
-          "title": "Giải vô địch bóng đá thế giới 2026 (Bảng C)",
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng K)",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_(B%E1%BA%A3ng_C)",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_K)",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup Group C",
+          "title": "2026 FIFA World Cup qualification – UEFA Group K",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_C",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_K",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup Group C",
+          "title": "2026 FIFA World Cup qualification – UEFA Group K",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q128810066",
+          "url": "https://www.wikidata.org/wiki/Q131356933",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
       ]
     },
     {
-      "key": "Q128810071",
+      "key": "Q131356934",
       "date": "2026-01-01",
-      "titleVi": "Giải vô địch bóng đá thế giới 2026 (Bảng G)",
-      "titleEn": "2026 FIFA World Cup Group G",
-      "summaryVi": "Bảng G của Giải vô địch bóng đá thế giới 2026 được diễn ra từ ngày 15 đến ngày 26 tháng 6 năm 2026. Bảng này bao gồm các đội tuyển Bỉ, Ai Cập, Iran và New Zealand. Hai đội đứng đầu mỗi bảng, cùng với đội xếp thứ ba nếu là một trong tám đội có thành tích tốt nhất, sẽ giành quyền vào vòng đấu loại trực tiếp.",
-      "summaryEn": "Group G of the 2026 FIFA World Cup took place from June 15 to 26, 2026. The group consisted of Belgium, Egypt, Iran, and New Zealand. All of the matches in Group G were played at three venues on the West Coast of the United States and Canada: SoFi Stadium in the Greater Los Angeles area; Lumen Field in Seattle; and BC Place in Vancouver.",
+      "titleVi": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng L)",
+      "titleEn": "2026 FIFA World Cup qualification – UEFA Group L",
+      "summaryVi": "Bảng L của vòng loại Giải vô địch bóng đá thế giới 2026 khu vực châu Âu là một trong 12 bảng đấu của UEFA tại vòng loại Giải vô địch bóng đá thế giới để xác định các đội tuyển giành quyền tham dự Giải vô địch bóng đá thế giới 2026 tại Canada, Mexico và Hoa Kỳ. Bảng này bao gồm năm đội tuyển: Croatia, Séc, Quần đảo Faroe, Gibraltar và Montenegro. Các đội sẽ thi đấu với nhau trên sân nhà và sân khách theo thể thức vòng tròn tính điểm từ tháng 3 đến tháng 11 năm 2025. Tuy nhiên, vì Croatia đã tham dự vòng tứ kết Nations League A vào tháng 3 nên đội tuyển này sẽ bắt đầu chiến dịch vòng loại vào tháng 6 năm 2025.",
+      "summaryEn": "The 2026 FIFA World Cup qualification UEFA Group L was one of the twelve UEFA groups in the World Cup qualification tournament to decide which teams would qualify for the 2026 FIFA World Cup final tournament in Canada, Mexico and the United States. Group L consisted of five teams: Croatia, the Czech Republic, the Faroe Islands, Gibraltar and Montenegro. The teams played against each other home-and-away in a round-robin format from March to November 2025. However, as Croatia were involved in the Nations League A quarter-finals in March, they began their qualifying campaign in June 2025.",
       "location": null,
       "latitude": null,
       "longitude": null,
-      "languages": 39,
-      "revisedAt": "2026-07-20T06:33:16Z",
+      "languages": 23,
+      "revisedAt": "2025-12-16T03:08:03Z",
       "sources": [
         {
-          "title": "Giải vô địch bóng đá thế giới 2026 (Bảng G)",
+          "title": "Vòng loại Giải vô địch bóng đá thế giới 2026 – Khu vực châu Âu (Bảng L)",
           "publisher": "Wikipedia tiếng Việt",
-          "url": "https://vi.wikipedia.org/wiki/Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_(B%E1%BA%A3ng_G)",
+          "url": "https://vi.wikipedia.org/wiki/V%C3%B2ng_lo%E1%BA%A1i_Gi%E1%BA%A3i_v%C3%B4_%C4%91%E1%BB%8Bch_b%C3%B3ng_%C4%91%C3%A1_th%E1%BA%BF_gi%E1%BB%9Bi_2026_%E2%80%93_Khu_v%E1%BB%B1c_ch%C3%A2u_%C3%82u_(B%E1%BA%A3ng_L)",
           "language": "vi",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup Group G",
+          "title": "2026 FIFA World Cup qualification – UEFA Group L",
           "publisher": "Wikipedia tiếng Anh",
-          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_L",
           "language": "en",
           "license": "CC BY-SA 4.0"
         },
         {
-          "title": "2026 FIFA World Cup Group G",
+          "title": "2026 FIFA World Cup qualification – UEFA Group L",
           "publisher": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q128810071",
+          "url": "https://www.wikidata.org/wiki/Q131356934",
           "language": "multilingual",
           "license": "CC0 1.0"
         }
